@@ -1,0 +1,1 @@
+{"version":3,"file":"note.entity.js","sourceRoot":"","sources":["../../../src/notes/entities/note.entity.ts"],"names":[],"mappings":";;;AAAA,MAAa,IAAI;IACf,EAAE,CAAS;IACX,SAAS,CAAS;IAClB,cAAc,CAAS;IACvB,OAAO,CAAS;IAChB,SAAS,CAAO;IAChB,SAAS,CAAO;IAChB,SAAS,CAAS;IAClB,SAAS,CAAS;IAElB,YAAY,OAAsB;QAChC,MAAM,CAAC,MAAM,CAAC,IAAI,EAAE,OAAO,CAAC,CAAC;IAC/B,CAAC;CACF;AAbD,oBAaC"}
